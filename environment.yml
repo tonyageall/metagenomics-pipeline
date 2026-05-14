@@ -1,0 +1,23 @@
+name: base
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - nextflow>=24
+  - minimap2
+  - samtools
+  - kraken2
+  - bracken
+  - spades
+  - prodigal
+  - cd-hit
+  - salmon
+  - seqkit
+  - seqtk
+  - gatk4
+  - blast
+  - antismash
+  - python>=3.11
+  - biopython
+  - pandas

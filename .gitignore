@@ -1,0 +1,24 @@
+# Nextflow runtime
+work/
+.nextflow/
+.nextflow.log*
+
+# Test data (FASTQs not tracked — see test/README.md for accessions)
+test/*.fastq.gz
+test/*.fq.gz
+data/*.fastq.gz
+data/*.fq.gz
+
+# Large reference databases (not tracked — see reference/README.md)
+reference/gatk_hg38/
+reference/kraken2_minusb/
+reference/kraken2_viral/
+reference/ha_na_proteins/
+reference/test/
+!reference/README.md
+
+# Pipeline outputs
+results/
+
+# Other repos
+metagenomics-infra/
