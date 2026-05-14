@@ -6,6 +6,9 @@ work/
 # Test data (FASTQs not tracked — see test/README.md for accessions)
 test/*.fastq.gz
 test/*.fq.gz
+test/flu/
+test/covid/
+test/wastewater/
 data/*.fastq.gz
 data/*.fq.gz
 
@@ -14,6 +17,7 @@ reference/gatk_hg38/
 reference/kraken2_minusb/
 reference/kraken2_viral/
 reference/ha_na_proteins/
+reference/clade_refs/
 reference/test/
 !reference/README.md
 
